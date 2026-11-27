@@ -136,7 +136,7 @@ def build_manifest(version: str, pkg_sha: str, zip_bytes: bytes, file_entries: l
         "limits": [
             "Synthetic dev (10/10) and holdout (6/6) prove instruction/boundary compliance in isolated sandboxes, NOT real-student score gains or long-term transfer.",
             "Gemini CLI and Agents native runtime invocation are NOT_RUN (only symlink identity verified).",
-            "No remote repository push, public release, or license selection has been performed without explicit authorization.",
+            "Private GitHub repository created and pushed (huangzigen666/wenfenskill); no public release or open-source license selection has been performed yet.",
         ],
     }
 

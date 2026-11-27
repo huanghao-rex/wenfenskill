@@ -43,5 +43,5 @@ rm ~/.codex/skills/wenfenskill ~/.claude/skills/wenfenskill
 - **结构与分发包**：`STRUCTURE_PASS`（S1–S6 全通）+ `PACKAGE_VERIFY_PASS`（`v0.1.1` 摘要 `d7c640bf...`，可数学回退单行 `metadata.version` 精确复现受测候选摘要 `2d7dabf4...`）。
 - **合成行为评测**：开发集 `dev-v0.1.1` 10/10 PASS、冻结留出集 `holdout-v0.1.1` 6/6 PASS（0 关键失败，独立盲审）。
 - **本机宿主实测**：Codex CLI `0.172.0` 原生调用 3/3 PASS 且隔离项目 `0→1→0` 发现/卸除回环 PASS；Claude Code `2.1.287` 空目录 `/wenfenskill` 无噪声触发 PASS；本机 5 侧全局软链单 inode 同源，Hermes 未动。
-- **尚未验证（`NOT_RUN`）**：Gemini / Agents 宿主原生运行调用、远端发布与开源许可证选择、以及真实考生提分或长期迁移效果（**严禁将合成行为通过表述为已证明提分有效**）。
+- **尚未验证（`NOT_RUN`）**：Gemini / Agents 宿主原生运行调用、公开发布与开源许可证选择（私有远端仓库 `huangzigen666/wenfenskill` 已建仓推送），以及真实考生提分或长期迁移效果（**严禁将合成行为通过表述为已证明提分有效**）。
 - 评测题集与评分标准物理隔离于 `evals/` 目录，原始运行日志留存于被 `.gitignore` 忽略的 `evals/runs/`，不进入 `skills/wenfenskill/` 分发包。
