@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "kind": "LOCAL_VERIFIED_SKILL_DISTRIBUTION",
+  "artifact_id": "wenfenskill-0.1.1",
+  "version": "0.1.1",
+  "source_directory": "skills/wenfenskill",
+  "package_sha256": "d7c640bfc4f86d6dbb408d9540acf83a0634895cd85cd93737aaddd40e3592a0",
+  "package_digest_algorithm": "SHA256 over sorted relative UTF-8 path, NUL, file bytes, NUL",
+  "metadata_only_promotion": {
+    "tested_candidate_version": "0.1.0",
+    "tested_candidate_sha256": "2d7dabf42bc98117b40f45fe449882e3273ddb5708c570dfb589dbdd7be9cb73",
+    "tested_base_commit": "8f2e55a",
+    "allowed_delta": "Only SKILL.md metadata.version 0.1.0 -> 0.1.1; reversing that exact line reproduces tested_candidate_sha256",
+    "reverted_sha256_verified": true,
+    "body_and_other_six_files_unchanged": true
+  },
+  "files": [
+    {
+      "source_path": "skills/wenfenskill/SKILL.md",
+      "archive_member": "wenfenskill/SKILL.md",
+      "bytes": 8981,
+      "sha256": "45abd937188f985774902a542b9165e8fe10c2d6cd2132c5e9cace5b9db0b72c"
+    },
+    {
+      "source_path": "skills/wenfenskill/agents/openai.yaml",
+      "archive_member": "wenfenskill/agents/openai.yaml",
+      "bytes": 343,
+      "sha256": "b0a9f8f48f50fe1c6dbfdb5bec832098654884b84a83a3c3db8fa4671144d50b"
+    },
+    {
+      "source_path": "skills/wenfenskill/references/diagnosis-and-transfer.md",
+      "archive_member": "wenfenskill/references/diagnosis-and-transfer.md",
+      "bytes": 5717,
+      "sha256": "9e4d5e378d476fb68c47866181412b62886d330610ccefffbea209d99ad22b64"
+    },
+    {
+      "source_path": "skills/wenfenskill/references/humanities-protocols.md",
+      "archive_member": "wenfenskill/references/humanities-protocols.md",
+      "bytes": 5510,
+      "sha256": "27b46e4071e054dda08c5900e44a4aa9e032d39dc17a82aaac7498569fdc0f1f"
+    },
+    {
+      "source_path": "skills/wenfenskill/references/stem-protocols.md",
+      "archive_member": "wenfenskill/references/stem-protocols.md",
+      "bytes": 5766,
+      "sha256": "de4c542ac43bf3736435a57fabc04628bccb883507e019a119a8af7284722207"
+    },
+    {
+      "source_path": "skills/wenfenskill/references/strategy-and-exam-rules.md",
+      "archive_member": "wenfenskill/references/strategy-and-exam-rules.md",
+      "bytes": 5305,
+      "sha256": "27daf01cf87b34a7ab534af9ae452c32ee5db7963ce307cd7f89f8c2d834d5b4"
+    },
+    {
+      "source_path": "skills/wenfenskill/references/theory-and-boundaries.md",
+      "archive_member": "wenfenskill/references/theory-and-boundaries.md",
+      "bytes": 5330,
+      "sha256": "b843e85258d2dd8ff199627aa5b76436486780cf4b206bdd97293f90347d9e4a"
+    }
+  ],
+  "archive": {
+    "path": "artifacts/wenfenskill-0.1.1.zip",
+    "bytes": 21113,
+    "sha256": "e20ca46ba37d801fb5d9dd8cd5df62977f5806066f38d02190cb0ff5e8589746",
+    "timestamp_note": "Fixed ZIP timestamps (2026-11-27 00:00:00) ensure byte-reproducible builds"
+  },
+  "verified_scope": {
+    "structure": "STRUCTURE_PASS (S1-S6 via scripts/check_project.py)",
+    "synthetic_dev_eval": "10/10 PASS, 0 critical failures on tested candidate 2d7dabf4... (gpt-6-luna read-only sandbox, independent blind audit)",
+    "synthetic_holdout_eval": "6/6 PASS, 0 critical failures on tested candidate 2d7dabf4... (BEHAVIOR_HOLDOUT_PASS, independent blind audit)",
+    "host_install_and_lifecycle": "Codex CLI 0.172.0 (3/3 native smoke + 0->1->0 repo-scoped discovery/uninstall) & Claude Code 2.1.287 (clean native /wenfenskill Step 0 smoke) on macOS arm64; single-inode symlink across ~/.codex, ~/.claude, ~/.claude-agy, ~/.agents, ~/.gemini; Hermes untouched"
+  },
+  "limits": [
+    "Synthetic dev (10/10) and holdout (6/6) prove instruction/boundary compliance in isolated sandboxes, NOT real-student score gains or long-term transfer.",
+    "Gemini CLI and Agents native runtime invocation are NOT_RUN (only symlink identity verified).",
+    "No remote repository push, public release, or license selection has been performed without explicit authorization."
+  ]
+}

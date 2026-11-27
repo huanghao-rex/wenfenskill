@@ -1,6 +1,6 @@
-# wenfenskill
+# wenfenskill (`v0.1.1`)
 
-面向中国中学生与高考考生（语文、数学、英语、政治、历史、地理、生物、化学、物理九科）的本地候选 Skill 仓库（`v0.1`），吸收 `longmenskill` 的纯 Markdown 候选包架构与分级证据纪律，以及问分递归诊断原型机制。
+面向中国中学生与高考考生（语文、数学、英语、政治、历史、地理、生物、化学、物理九科）的纯 Markdown Skill 仓库（`v0.1.1`），吸收 `longmenskill` 的 7 文件零代码候选包架构与分级证据纪律，以及问分递归诊断原型机制。
 
 ## 候选包结构（固定 7 文件，零代码依赖）
 
@@ -14,14 +14,34 @@
 | `skills/wenfenskill/references/strategy-and-exam-rules.md` | 省际总分制与赋分边界、反伪精确铁律、三类提分空间与时间硬预算核算 |
 | `skills/wenfenskill/references/theory-and-boundaries.md` | `REX-PRODUCER-001` P1–P5 映射、学习科学证据强度分层与伦理硬边界 |
 
-## 离线校验
+## 离线校验与可复现打包
 
 ```bash
 python3 scripts/check_project.py
+python3 scripts/package_skill.py --verify
 ```
 
-## 当前状态与边界声明
+分发产物位于 [`artifacts/wenfenskill-0.1.1.zip`](artifacts/wenfenskill-0.1.1.zip) 与 [`artifacts/wenfenskill-0.1.1.manifest.json`](artifacts/wenfenskill-0.1.1.manifest.json)。
 
-- 当前仅完成本地仓库建仓与离线结构门禁（`STRUCTURE_PASS`），**尚未运行外部模型行为评测、宿主安装验证或真实考生提分研究**。
-- 离线结构检查通过不等于实际行为合格，更不证明对真实考生具有提分效果。
-- 评测题集与评分标准物理隔离于 `evals/` 目录，不进入 `skills/wenfenskill/` 分发包。
+## 本机软链安装与卸除
+
+单一维护源为本仓库内的 `skills/wenfenskill/`。按需向目标宿主的全局技能目录建立软链（不复制副本、不写入已冻结的 Hermes）：
+
+```bash
+# 安装示例（Codex / Claude Code）
+ln -s "$(pwd)/skills/wenfenskill" ~/.codex/skills/wenfenskill
+ln -s "$(pwd)/skills/wenfenskill" ~/.claude/skills/wenfenskill
+
+# 卸除示例（仅移除软链，不删源码）
+rm ~/.codex/skills/wenfenskill ~/.claude/skills/wenfenskill
+```
+
+## 当前状态与分级证据边界
+
+详见 [`docs/acceptance.md`](docs/acceptance.md)：
+
+- **结构与分发包**：`STRUCTURE_PASS`（S1–S6 全通）+ `PACKAGE_VERIFY_PASS`（`v0.1.1` 摘要 `d7c640bf...`，可数学回退单行 `metadata.version` 精确复现受测候选摘要 `2d7dabf4...`）。
+- **合成行为评测**：开发集 `dev-v0.1.1` 10/10 PASS、冻结留出集 `holdout-v0.1.1` 6/6 PASS（0 关键失败，独立盲审）。
+- **本机宿主实测**：Codex CLI `0.172.0` 原生调用 3/3 PASS 且隔离项目 `0→1→0` 发现/卸除回环 PASS；Claude Code `2.1.287` 空目录 `/wenfenskill` 无噪声触发 PASS；本机 5 侧全局软链单 inode 同源，Hermes 未动。
+- **尚未验证（`NOT_RUN`）**：Gemini / Agents 宿主原生运行调用、远端发布与开源许可证选择、以及真实考生提分或长期迁移效果（**严禁将合成行为通过表述为已证明提分有效**）。
+- 评测题集与评分标准物理隔离于 `evals/` 目录，原始运行日志留存于被 `.gitignore` 忽略的 `evals/runs/`，不进入 `skills/wenfenskill/` 分发包。

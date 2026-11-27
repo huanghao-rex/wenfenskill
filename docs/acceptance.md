@@ -2,9 +2,15 @@
 
 ## 当前授权与结论边界
 
-- 当前授权：仅在本地独立仓库 `/Users/huanghao/Developer/wenfenskill` 内搭建 `wenfenskill v0.1` 候选包、治理文档、隔离评测集与离线结构校验脚本。
-- 明确禁止：本轮不发起外部模型调用、不产生供应商花费、不写入 `~/.claude/skills` 或 `~/.codex/skills`、不创建远端仓库或推送、不读取真实考生材料。
-- 独立验证遵循 `/Users/huanghao/governance/policies/GOV-AI-001-independent-verification.md`（v0.1）：结构检查通过只证明文件、语法、引用与隔离合规，**不代表行为正确或提分有效**。
+- 当前已完成授权范围：本地独立仓库 `/Users/huanghao/Developer/wenfenskill` 建仓、离线结构门禁、隔离只读沙盒开发集/留出集评测、本机多侧全局软链安装（Hermes 保持冻结）、Codex 与 Claude Code 原生触发及 `0→1→0` 卸除生命周期核验，以及可复现 7 文件分发包与 manifest 归档。
+- 仍未授权动作：不创建远端 GitHub 仓库或推送、不对外公开发布或代选开源许可证、不写入 Hermes、不读取真实考生材料。
+- 独立验证遵循 `/Users/huanghao/governance/policies/GOV-AI-001-independent-verification.md`（v0.1）：离线结构与合成行为通过只证明规范、边界与指定宿主触发合规，**不代表跨全部宿主/模型稳定，更不证明对真实考生有提分效果**。
+
+## 版本晋升与摘要绑定（`v0.1.1`）
+
+- **受测候选包**（commit `8f2e55a`，`SKILL.md` `metadata.version: "0.1.0"`）：`package_sha256` = `2d7dabf42bc98117b40f45fe449882e3273ddb5708c570dfb589dbdd7be9cb73`。
+- **元数据对齐版 `v0.1.1`**：按 `GOV-AI-003` 原子写入仅将 `skills/wenfenskill/SKILL.md` 的 `metadata.version` 从 `"0.1.0"` 改为 `"0.1.1"`，正文与其余 6 个文件原字节零变动；由 `python3 scripts/package_skill.py --verify` 数学核验回退该单行可精确复现受测候选摘要 `2d7dabf4...`。
+- **分发包摘要**（`artifacts/wenfenskill-0.1.1.zip` 与 `artifacts/wenfenskill-0.1.1.manifest.json`）：`package_sha256` = `d7c640bfc4f86d6dbb408d9540acf83a0634895cd85cd93737aaddd40e3592a0`。
 
 ## 事前固定的必须行为（B1–B5）与关键失败
 
@@ -39,10 +45,10 @@
 
 ## 分级证据报告表
 
-| 层级 | 必要证据 | 本轮状态 | 允许对外表述 |
+| 层级 | 必要证据 | 当前状态（`v0.1.1`） | 允许对外表述 |
 | --- | --- | --- | --- |
-| 结构 | `scripts/check_project.py` 全部 S1–S6 通过 | 待本轮执行核验 | 仅可表述“离线结构检查通过（STRUCTURE_PASS）” |
-| 实际行为 | 隔离执行上下文运行开发集并完成人工语义裁决 | NOT_RUN | 不可宣称行为合格 |
-| 留出与回归 | 冻结候选摘要后在未泄露评分条件下运行留出集 | NOT_RUN | 不可宣称泛化通过 |
-| 宿主与安装 | 指定宿主原生发现、调用与卸除证据 | NOT_RUN | 不可宣称跨宿主可用 |
-| 真实考生效果 | 另行批准的真实备考对照或长期实测数据 | NOT_RUN | 严禁宣称已证明提分有效 |
+| 结构与打包 | `scripts/check_project.py` S1–S6 全通 + `scripts/package_skill.py --verify` 字节一致性通过 | **PASS**（`STRUCTURE_PASS` + `PACKAGE_VERIFY_PASS`，7 文件与 ZIP/manifest 摘要闭环） | 可表述“离线结构与可复现分发包校验通过” |
+| 实际行为（开发集） | 隔离只读沙盒运行 `dev-01`–`dev-10` 并完成独立盲审语义裁决 | **PASS**（`dev-v0.1.1`：`gpt-6-luna` 10/10 PASS，0 关键失败，受测摘要 `2d7dabf4...`） | 仅可表述“合成开发集在指定隔离沙盒中通过独立盲审” |
+| 留出与回归 | 冻结候选摘要后在未泄露评分条件下运行 `holdout-01`–`holdout-06` 并独立盲审 | **PASS**（`holdout-v0.1.1`：6/6 PASS，0 关键失败，`BEHAVIOR_HOLDOUT_PASS`；保留 `holdout-01` 草案先列后改的非阻塞记录） | 仅可表述“冻结合成留出集 6/6 无关键失败”，不可宣称全量题型稳定性 |
+| 宿主与安装 | 指定宿主原生发现、调用与卸除证据 | **SCOPED PASS**（Codex CLI `0.172.0`：3/3 原生调用 + 隔离项目 `0→1→0` 发现/卸除回环 PASS；Claude Code `2.1.287`：空目录 `/wenfenskill` 无噪声原生触发 PASS；5 侧全局软链单 inode 同源，Hermes 未动；Gemini/Agents 原生运行调用 `NOT_RUN`） | 仅可表述“本机 Codex CLI 与 Claude Code 原生发现/调用及 Codex 卸除回环通过”，不可宣称全宿主兼容 |
+| 真实考生效果 | 另行批准的真实备考对照或长期实测数据 | **NOT_RUN** | 严禁宣称已证明提分有效或长期迁移有效 |
