@@ -1,0 +1,4 @@
+interface:
+  display_name: "wenfenskill"
+  short_description: "面向中国九科考生的单题双速错因诊断、迁移检验与省际考情复习排序"
+  default_prompt: "请用 $wenfenskill 根据我当前的科目、题目草稿或备考条件，开展按需考情锚定的错因诊断、补学迁移或时间预算内复习排序。"
