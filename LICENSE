@@ -1,0 +1,19 @@
+# Dual License — wenfenskill
+
+Copyright (c) 2026 Huang Hao (Rex)
+
+This repository uses a dual-licensing model:
+
+1. **Skill Content, Protocols, Documentation, Evaluation Suites, and Distribution Archives**
+   - Scope: `skills/`, `docs/`, `evals/`, `README.md`, `AGENTS.md`, `artifacts/wenfenskill-*.zip`, `artifacts/wenfenskill-*.manifest.json`, and all other non-code Markdown, YAML, and JSON materials in this repository.
+   - License: **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**
+   - Full legal text: [`LICENSE-CC-BY-NC-SA-4.0`](LICENSE-CC-BY-NC-SA-4.0)
+   - Canonical URL: https://creativecommons.org/licenses/by-nc-sa/4.0/
+   - Summary: You may share and adapt the material for non-commercial purposes, provided you give appropriate credit, indicate if changes were made, and distribute your contributions under the same license. Commercial use requires prior written permission from the copyright holder.
+
+2. **Scripts and Source Code**
+   - Scope: `scripts/` and all executable source code files (such as `*.py` and `*.sh`) in this repository.
+   - License: **MIT License**
+   - Full legal text: [`LICENSE-MIT`](LICENSE-MIT)
+
+All materials and scripts are provided "AS IS", without warranty of any kind.

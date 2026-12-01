@@ -2,8 +2,8 @@
 
 ## 当前授权与结论边界
 
-- 当前已完成授权范围：本地独立仓库 `/Users/huanghao/Developer/wenfenskill` 建仓、离线结构门禁、隔离只读沙盒开发集/留出集评测、本机多侧全局软链安装（Hermes 保持冻结）、Codex 与 Claude Code 原生触发及 `0→1→0` 卸除生命周期核验、可复现 7 文件分发包与 manifest 归档，以及私有远端仓库 `huangzigen666/wenfenskill` 建仓与 `main` 推送。
-- 仍未授权动作：不将仓库转为公开或对外发布、不代选开源许可证、不写入 Hermes、不读取真实考生材料。
+- 当前已完成授权范围：本地独立仓库 `/Users/huanghao/Developer/wenfenskill` 建仓、离线结构门禁、隔离只读沙盒开发集/留出集评测、本机多侧全局软链安装（Hermes 保持冻结）、Codex 与 Claude Code 原生触发及 `0→1→0` 卸除生命周期核验、可复现 7 文件分发包与 manifest 归档、私有远端仓库 `huangzigen666/wenfenskill` 建仓与 `main` 推送，以及双许可确立（内容与分发包 `CC BY-NC-SA 4.0` + 脚本 `MIT`）。
+- 仍未授权动作：不将仓库转为公开或对外发布、不写入 Hermes、不读取真实考生材料。
 - 独立验证遵循 `/Users/huanghao/governance/policies/GOV-AI-001-independent-verification.md`（v0.1）：离线结构与合成行为通过只证明规范、边界与指定宿主触发合规，**不代表跨全部宿主/模型稳定，更不证明对真实考生有提分效果**。
 
 ## 版本晋升与摘要绑定（`v0.1.1`）

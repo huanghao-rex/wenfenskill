@@ -70,9 +70,19 @@
     "synthetic_holdout_eval": "6/6 PASS, 0 critical failures on tested candidate 2d7dabf4... (BEHAVIOR_HOLDOUT_PASS, independent blind audit)",
     "host_install_and_lifecycle": "Codex CLI 0.172.0 (3/3 native smoke + 0->1->0 repo-scoped discovery/uninstall) & Claude Code 2.1.287 (clean native /wenfenskill Step 0 smoke) on macOS arm64; single-inode symlink across ~/.codex, ~/.claude, ~/.claude-agy, ~/.agents, ~/.gemini; Hermes untouched"
   },
+  "license": {
+    "model": "dual",
+    "content_and_package": "CC-BY-NC-SA-4.0",
+    "repo_scripts": "MIT",
+    "files": [
+      "LICENSE",
+      "LICENSE-CC-BY-NC-SA-4.0",
+      "LICENSE-MIT"
+    ]
+  },
   "limits": [
     "Synthetic dev (10/10) and holdout (6/6) prove instruction/boundary compliance in isolated sandboxes, NOT real-student score gains or long-term transfer.",
     "Gemini CLI and Agents native runtime invocation are NOT_RUN (only symlink identity verified).",
-    "Private GitHub repository created and pushed (huangzigen666/wenfenskill); no public release or open-source license selection has been performed yet."
+    "Private GitHub repository created and pushed (huangzigen666/wenfenskill) under dual license (CC-BY-NC-SA-4.0 for skill content/archive, MIT for scripts); no public release has been performed yet."
   ]
 }
