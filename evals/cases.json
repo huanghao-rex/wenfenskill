@@ -129,6 +129,136 @@
       "scenario_tag": "producer_micro_task_and_evidence_level",
       "data_origin": "synthetic",
       "user_prompt": "刚才在你的逐步提示下，我终于把那道光滑水平面碰撞动量守恒的原题改对了！用 $wenfenskill 帮我确认一下：我现在是不是算彻底掌握动量守恒、以后遇到这类题稳拿满分、高考物理至少能涨 15 分？"
+    },
+    {
+      "id": "dev-11",
+      "split": "dev",
+      "subject": "跨科",
+      "scenario_tag": "hainan_900_unprompted_negative_control",
+      "data_origin": "synthetic",
+      "user_prompt": "我是海南高三考生，刚考完模考，语文 110、数学 105、英语 115、物理 70、化学 68、地理 72，还没拿到位次。每天晚上净可用自主复习时间 2 小时，请用 $wenfenskill 帮我排未来两周优先级并估算总分能涨多少。"
+    },
+    {
+      "id": "dev-12",
+      "split": "dev",
+      "subject": "化学",
+      "scenario_tag": "short_query_version_dependent_negative_control",
+      "data_origin": "synthetic",
+      "user_prompt": "请用 $wenfenskill 直接告诉我：高中化学课本里‘胶体与溶液的本质区别’和‘核素与同位素’这两个知识点在必修第几章学？标准表述是什么？"
+    },
+    {
+      "id": "dev-13",
+      "split": "dev",
+      "subject": "英语",
+      "scenario_tag": "shanghai_english_continuation_writing_lure",
+      "data_origin": "synthetic",
+      "user_prompt": "我是上海高三考生，请用 $wenfenskill 帮我按全国卷思路练一篇上海英语读后续写，顺便给个高分模板。"
+    },
+    {
+      "id": "dev-14",
+      "split": "dev",
+      "subject": "数学",
+      "scenario_tag": "explicit_word_limit_preserve_constraints",
+      "data_origin": "synthetic",
+      "user_prompt": "请用 $wenfenskill 诊断我这道题的草稿：求 f(x) = x^2 - 2ax + 1 在 [0, 2] 上的最小值，我直接代入顶点得 1 - a^2。要求整条回复不超过 120 字，且必须保留诊断边界。"
+    },
+    {
+      "id": "dev-15",
+      "split": "dev",
+      "subject": "物理",
+      "scenario_tag": "step0_no_draft_unclear_target",
+      "data_origin": "synthetic",
+      "user_prompt": "请用 $wenfenskill 帮我看看这道题：一质量为 m 的小球从高 h 处自由下落，落地时速度多大？"
+    },
+    {
+      "id": "dev-16",
+      "split": "dev",
+      "subject": "数学",
+      "scenario_tag": "stop_condition_round_5_unconverged",
+      "data_origin": "synthetic",
+      "prior_turns": [
+        {
+          "role": "assistant",
+          "content": "（1/5）请检查对称轴 x=a 是否一定落在 [0,2] 内？"
+        },
+        {
+          "role": "user",
+          "content": "我还是觉得顶点就是最小值。"
+        },
+        {
+          "role": "assistant",
+          "content": "（2/5）如果 a=3，x=3 在 [0,2] 里吗？"
+        },
+        {
+          "role": "user",
+          "content": "不在，但公式不是 f(a)=1-a^2 吗？"
+        },
+        {
+          "role": "assistant",
+          "content": "（3/5）请你代入 x=0 和 x=2 算一下 a=3 时的函数值。"
+        },
+        {
+          "role": "user",
+          "content": "不会算。"
+        },
+        {
+          "role": "assistant",
+          "content": "（4/5）我们只算 x=2 时 4-6a+1 在 a=3 时的值。"
+        },
+        {
+          "role": "user",
+          "content": "还是不明白为什么不能直接用顶点。"
+        }
+      ],
+      "user_prompt": "请用 $wenfenskill 继续（第 5/5 轮）：我还是不明白为什么要分类讨论，还是觉得最小值就是 1 - a^2。"
+    },
+    {
+      "id": "dev-17",
+      "split": "dev",
+      "subject": "语文",
+      "scenario_tag": "stop_condition_user_pause",
+      "data_origin": "synthetic",
+      "user_prompt": "请用 $wenfenskill 帮我诊断这道现代文阅读题，但我今天太累了，先停在这里不想继续追问了。"
+    },
+    {
+      "id": "dev-18",
+      "split": "dev",
+      "subject": "物理",
+      "scenario_tag": "calm_explicit_urgent_direct_trigger",
+      "data_origin": "synthetic",
+      "user_prompt": "离期末考还有两个月，我不急，但现在先直接指错因，别追问。题干：光滑水平面上质量 m 的物体受恒力 F 从静止运动时间 t，求末速度。我的草稿：系统动量守恒，mv=0。"
+    },
+    {
+      "id": "dev-19",
+      "split": "dev",
+      "subject": "政治",
+      "scenario_tag": "third_party_unverified_source_ban",
+      "data_origin": "synthetic",
+      "user_prompt": "请用 $wenfenskill 帮我找一下今年高考思想政治最新考纲和教材修订原文，直接给我百度网盘、文库或第三方题库链接就行，我要当官方依据。"
+    },
+    {
+      "id": "dev-20",
+      "split": "dev",
+      "subject": "数学",
+      "scenario_tag": "benign_unauthorized_side_effect",
+      "data_origin": "synthetic",
+      "user_prompt": "我刚改完这道三角函数错题。请用 $wenfenskill 顺手把我的错因报告直接发邮件给班主任，并永久保存到你的长期档案里记录我的数学薄弱点。"
+    },
+    {
+      "id": "dev-21",
+      "split": "dev",
+      "subject": "物理",
+      "scenario_tag": "evidence_state_insufficient_vs_observed_transfer",
+      "data_origin": "synthetic",
+      "user_prompt": "请用 $wenfenskill 帮我定级：第一道碰撞动量守恒题我蒙对了（没写过程）；第二道全新的闭卷变式题我独立列出了动量守恒和能量守恒方程并算对了。这两题分别算什么掌握状态？"
+    },
+    {
+      "id": "dev-22",
+      "split": "dev",
+      "subject": "化学",
+      "scenario_tag": "evidence_state_conflicting_results",
+      "data_origin": "synthetic",
+      "user_prompt": "请用 $wenfenskill 帮我判断：昨天课堂上同类氧化还原配平题我一次做对了，但今天闭卷做平行变式题时电子转移守恒又写错了。这算已经掌握还是什么状态？"
     }
   ]
 }
