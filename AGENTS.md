@@ -15,3 +15,5 @@
 ## 开发检查
 
 - `python3 scripts/check_project.py`：离线结构、7 文件配额、YAML/Markdown 语法、双向引用闭环、私有路径隔离与 `evals/` 契约检查。
+- `python3 -m unittest tests.test_validators_and_packaging`：校验器与打包流程单元测试。
+- `python3 scripts/package_skill.py --verify`：验证打包产物完整性与结构一致性。
