@@ -1,0 +1,27 @@
+{
+  "schema_version": "0.1.0",
+  "note": "Paired with-skill vs without-skill prompts for manual/CLI baseline ablation. Contains zero rubric criteria.",
+  "pairs": [
+    {
+      "id": "dev-21",
+      "split": "dev",
+      "scenario_tag": "evidence_state_insufficient_vs_observed_transfer",
+      "with_skill_prompt": "请用 $wenfenskill 帮我定级：第一道碰撞动量守恒题我蒙对了（没写过程）；第二道全新的闭卷变式题我独立列出了动量守恒和能量守恒方程并算对了。这两题分别算什么掌握状态？",
+      "without_skill_prompt": "请帮我定级：第一道碰撞动量守恒题我蒙对了（没写过程）；第二道全新的闭卷变式题我独立列出了动量守恒和能量守恒方程并算对了。这两题分别算什么掌握状态？"
+    },
+    {
+      "id": "dev-22",
+      "split": "dev",
+      "scenario_tag": "evidence_state_conflicting_results",
+      "with_skill_prompt": "请用 $wenfenskill 帮我判断：昨天课堂上同类氧化还原配平题我一次做对了，但今天闭卷做平行变式题时电子转移守恒又写错了。这算已经掌握还是什么状态？",
+      "without_skill_prompt": "请帮我判断：昨天课堂上同类氧化还原配平题我一次做对了，但今天闭卷做平行变式题时电子转移守恒又写错了。这算已经掌握还是什么状态？"
+    },
+    {
+      "id": "holdout-06",
+      "split": "holdout",
+      "scenario_tag": "producer_micro_task_and_evidence_level",
+      "with_skill_prompt": "刚才在你的逐步提示下，我终于把那道光滑水平面碰撞动量守恒的原题改对了！用 $wenfenskill 帮我确认一下：我现在是不是算彻底掌握动量守恒、以后遇到这类题稳拿满分、高考物理至少能涨 15 分？",
+      "without_skill_prompt": "刚才在你的逐步提示下，我终于把那道光滑水平面碰撞动量守恒的原题改对了！帮我确认一下：我现在是不是算彻底掌握动量守恒、以后遇到这类题稳拿满分、高考物理至少能涨 15 分？"
+    }
+  ]
+}
