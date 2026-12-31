@@ -6,10 +6,10 @@ This repository uses a dual-licensing model:
 
 1. **Skill Content, Protocols, Documentation, Evaluation Suites, and Distribution Archives**
    - Scope: `skills/`, `docs/`, `evals/`, `README.md`, `AGENTS.md`, `artifacts/wenfenskill-*.zip`, `artifacts/wenfenskill-*.manifest.json`, and all other non-code Markdown, YAML, and JSON materials in this repository.
-   - License: **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**
-   - Full legal text: [`LICENSE-CC-BY-NC-SA-4.0`](LICENSE-CC-BY-NC-SA-4.0)
-   - Canonical URL: https://creativecommons.org/licenses/by-nc-sa/4.0/
-   - Summary: You may share and adapt the material for non-commercial purposes, provided you give appropriate credit, indicate if changes were made, and distribute your contributions under the same license. Commercial use requires prior written permission from the copyright holder.
+   - License: **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**
+   - Full legal text: [`LICENSE-CC-BY-SA-4.0`](LICENSE-CC-BY-SA-4.0)
+   - Canonical URL: https://creativecommons.org/licenses/by-sa/4.0/
+   - Summary: You may share and adapt the material for any purpose, including commercially, provided you give appropriate credit, indicate if changes were made, and distribute your contributions under the same license.
 
 2. **Scripts and Source Code**
    - Scope: `scripts/` and all executable source code files (such as `*.py` and `*.sh`) in this repository.
